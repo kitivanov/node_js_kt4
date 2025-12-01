@@ -6,6 +6,8 @@ npm init -y
 
 npm install express mongoose nanoid
 
+node server.js
+
 сервер будет доступен по адресу: http://localhost:3000
 
 При первом запуске создастся файл БД sqlite
